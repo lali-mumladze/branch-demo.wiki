@@ -36,4 +36,4 @@ Section 1.10.33 of "de Finibus Bonorum et Malorum", written by Cicero in 45 BC
 
 
 
-[[back to top|Home#welcome-to-the-wiki-example-wiki!]]
+< a href="#welcome-to-the-wiki-example-wiki">Back to top</a>
